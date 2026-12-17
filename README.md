@@ -1,20 +1,26 @@
 # Utkarsh Agarwal | Energy systems, economics and AI
 
-[Portfolio overview](https://utkarsh-energy-research-portfolio.vercel.app/) · [Energy research](https://utkarsh-energy-research-portfolio.vercel.app/energy.html) · [Health and climate](https://utkarsh-energy-research-portfolio.vercel.app/health.html)
+[Portfolio overview](https://utkarsh-energy-research-portfolio.vercel.app/) · [Energy research](https://utkarsh-energy-research-portfolio.vercel.app/energy.html) · [Health and climate](https://utkarsh-energy-research-portfolio.vercel.app/health.html) · [Products and AI systems](https://utkarsh-energy-research-portfolio.vercel.app/systems.html)
 
-Research and engineering portfolio for the December 2026 application edition. The three routes separate a concise professional overview, electricity-market and flexibility research, and collaborative Odisha health research.
+Research and engineering portfolio for the December 2026 application edition. The four routes separate a concise professional overview, electricity-market and flexibility research, collaborative Odisha health research, and product and AI engineering.
 
 - Overview: conceptual energy-system atlas, research cases, Mission Control synthetic fixture and professional journey.
 - Energy: data infrastructure, CERC deviation settlement, two-stage grid-stress models, IEX model selection, demand-response RCT design, VPP architecture and optimisation.
 - Health: geospatial access research, telemedicine economics, five-module scientific architecture, animated fictional referral pathways and synthetic equation demonstration.
 
+- Products and AI: governed VPP core, scheduler, operator and consumer interfaces, supervised research dashboards, regulatory RAG, three energy product experiences, model evaluation, agent systems and scientific software.
+
 ## Reproduction
 
-Serve the three HTML files and `dsm.js` in the same directory with a static HTTP server. No framework, API keys, external JavaScript dependencies or restricted data are required. `node test_dsm.js` runs the standalone DSM checks. The calculation implements a **historical first-volume-band buyer rule**, including overdrawal, underdrawal, category-dependent limits and supplied normal-rate components. It rejects unsupported or missing inputs rather than extrapolating. It is not a current invoice engine or a release of the original POW-DR software.
+Serve the four HTML files and `dsm.js` in the same directory with a static HTTP server. No framework, API keys, external JavaScript dependencies or restricted data are required. `node test_dsm.js` runs the standalone DSM checks. The calculation implements a **historical first-volume-band buyer rule**, including overdrawal, underdrawal, category-dependent limits and supplied normal-rate components. It rejects unsupported or missing inputs rather than extrapolating. It is not a current invoice engine or a release of the original POW-DR software.
 
 The [2024 CERC Gazette](https://cercind.gov.in/regulations/192-GAZ.pdf#page=13), [buyer table](https://cercind.gov.in/regulations/192-GAZ.pdf#page=16) and [November 2024 erratum](https://cercind.gov.in/regulations/192-ERRATA.pdf#page=2) are the normative references for the limited rule implementation. Later amendments and other exceptions are outside scope.
 
 ## Release verification
+
+The products expansion passed 69 internal link/fragment checks and 23 JavaScript assertions for the seven-stage architecture selector and theme toggles using a simulated DOM. A fresh real-browser regression of this expansion has not been performed.
+
+Previous three-page release verification:
 
 - 137 standalone arithmetic, frequency, direction, category, volume-boundary and invalid-input assertions passed.
 - 142 local Chromium, static route/fragment and interaction checks passed, including 15 viewport-width checks (three pages at five widths).

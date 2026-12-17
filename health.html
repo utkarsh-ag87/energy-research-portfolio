@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Utkarsh Agarwal's collaborative health and climate research in Odisha, India: telemedicine access, transport economics, emissions and scientific software.">
+<meta name="color-scheme" content="light dark">
+<title>Health &amp; climate research | Utkarsh Agarwal</title>
+<style>
+:root{color-scheme:light;--ground:#f4ebe2;--paper:#fffaf3;--ink:#172e3b;--muted:#455963;--rule:#c4c5bc;--lake:#18556e;--rust:#963b2d;--ok:#245e4b;--stone:#ece6da;--wash:#e9eff0;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}[data-theme=dark]{color-scheme:dark;--ground:#1b2428;--paper:#202e34;--ink:#f1e6d9;--muted:#c0c9ca;--rule:#536166;--lake:#8bc6d7;--rust:#f2a695;--ok:#a3d6b7;--stone:#2d2f2d;--wash:#1d343c}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.6 var(--sans)}a{color:var(--lake);text-underline-offset:4px}a:hover{color:var(--rust)}button,input{font:inherit}button{cursor:pointer;background:var(--paper);border:1px solid var(--rule);color:var(--ink);padding:10px 14px}button:hover{border-color:var(--lake)}:focus-visible{outline:3px solid var(--rust);outline-offset:4px}.wrap{width:min(1204px,calc(100% - 64px));margin:auto}.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}.header{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:65px}.identity{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none}.mark{width:27px;height:27px;display:grid;place-items:center;border:1px solid var(--lake);font:600 10px var(--mono);color:var(--lake)}nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:13px}nav a{text-decoration:none}.eyebrow,.label{font:600 11px/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.045em;line-height:1.08}h1{font-size:clamp(43px,5.1vw,73px);margin:18px 0 20px}h1 em{color:var(--lake);font-weight:400}h2{font-size:clamp(29px,3.2vw,44px);margin-top:8px}h3{font-size:19px;line-height:1.3;margin:8px 0}.lead{max-width:53ch;color:var(--muted);font-size:17px}.hero{padding:54px 0 44px;background-image:repeating-linear-gradient(90deg,transparent 0,transparent 95px,color-mix(in srgb,var(--rule) 35%,transparent) 96px,transparent 97px)}.hero-grid{display:grid;grid-template-columns:1fr 1.04fr;gap:40px;align-items:center}.meta{margin:20px 0;color:var(--muted);font-size:12px}.cta{display:inline-block;background:var(--lake);color:var(--paper);padding:12px 18px;text-decoration:none;font-size:13px;font-weight:650}[data-theme=dark] .cta{color:#172e3b}.plate{margin:0;background:#1c343e;color:#eaf3f2;border:1px solid #52717a;min-width:0;box-shadow:0 14px 30px #152b361a}.plate-head,.plate-foot{padding:14px 16px;display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid #52717a;font:11px var(--mono)}.plate-head span:last-child,.plate-foot{color:#c1d3d7}.plate-foot{border-top:1px solid #52717a;border-bottom:0;align-items:center}.plate svg{display:block;width:100%;height:auto}.route-tabs{display:flex;gap:1px;background:#52717a}.route-tabs button{flex:1;min-width:0;background:#203c48;color:#eaf3f2;border:0;padding:12px 8px;font-size:12px;text-align:left;min-height:48px}.route-tabs button[aria-pressed=true]{background:#355867;box-shadow:inset 0 -3px #f5b29c}.route-tabs button:hover{background:#355867}.section{padding:49px 0;border-top:1px solid var(--rule)}.paper{background:var(--paper)}.stone{background:var(--stone)}.wash{background:var(--wash)}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:end;margin-bottom:26px}.section-head p{font-size:14px;color:var(--muted);max-width:55ch}.two{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}.two article{background:var(--paper);padding:23px}.two p,.stack p{font-size:14px;color:var(--muted)}.stack{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}.stack article{background:var(--paper);padding:19px 16px}.stack .index{font:12px var(--mono);color:var(--rust)}.stack h3{font-size:16px}.lab{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border:1px solid var(--rule)}.lab>div{padding:25px;min-width:0}.lab>div+div{border-left:1px solid var(--rule)}.field{margin:16px 0}.field label{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:600}.field output{font:600 12px var(--mono)}input[type=range]{width:100%;min-height:30px;accent-color:var(--lake)}.small{font-size:12px;color:var(--muted)}.metricrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.metric{border-top:1px solid var(--rule);padding:13px 0}.metric strong{font:400 clamp(25px,3vw,39px)/1.1 var(--serif);letter-spacing:-.04em;display:block}.metric span{font-size:12px;color:var(--muted)}.chart{width:100%;height:auto;display:block}.status{border-left:3px solid var(--lake);padding:10px 12px;background:var(--wash);font-size:13px;margin:12px 0}.research-note{display:grid;grid-template-columns:1fr 1fr;gap:28px}.research-note article{border-top:1px solid var(--rule);padding-top:15px}.research-note p{color:var(--muted);font-size:14px}details{border-top:1px solid var(--rule);margin-top:15px;padding-top:11px}summary{cursor:pointer;font-size:13px;font-weight:650}details p{margin:10px 0;font-size:13px;color:var(--muted)}.refs{padding:24px 0 16px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted)}.refs h2{font:650 12px var(--sans);text-transform:uppercase;letter-spacing:.035em;margin:0 0 7px}.refs nav{gap:8px 20px;font-size:12px;margin:8px 0}.footer{padding:13px 0 24px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted)}.skip{position:absolute;left:-100vw}.skip:focus{left:12px;top:10px;z-index:10;background:var(--paper);padding:10px}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:850px){.wrap{width:calc(100% - 44px)}.hero-grid,.section-head,.lab,.research-note{grid-template-columns:1fr;gap:22px}.lab>div+div{border-left:0;border-top:1px solid var(--rule)}.stack{grid-template-columns:repeat(2,1fr)}.hero{padding:32px 0}.section{padding:35px 0}}@media(max-width:520px){.wrap{width:calc(100% - 30px)}.header{min-height:60px;flex-wrap:wrap;padding:10px 0;gap:8px}.header nav{gap:10px;font-size:11px}.identity{font-size:14px}.header button{padding:6px 9px;font-size:12px}.two,.stack{grid-template-columns:1fr}.lab>div{padding:16px}.plate-head,.plate-foot{font-size:10px;padding:10px;flex-wrap:wrap}.hero-grid{gap:22px}.route-tabs button{font-size:11px}.section-head{gap:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.top{position:static}.route-tabs,.controls,.cta{display:none!important}.section{break-inside:avoid}.plate{box-shadow:none}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top">
+<div class="wrap header">
+<a class="identity" href="index.html">
+<span class="mark" aria-hidden="true">UA</span>Utkarsh Agarwal</a>
+<nav aria-label="Page navigation">
+<a href="index.html#work">← Research</a>
+<a href="#methods">Methods</a>
+<a href="#explorer">Evidence explorer</a>
+<button id="theme" type="button" aria-pressed="false">Dark</button>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Health economics / climate / geospatial science</p>
+<h1>Healthcare access.<br>
+<em>The cost of travel.</em>
+</h1>
+<p class="lead">At Intelehealth, as a J-PAL South Asia Data Science Fellow, I examined geographic access to healthcare and the potential travel, economic and environmental consequences of delivering care through telemedicine.</p>
+<p class="meta">Odisha, India · 30 districts · 1.46 million consultation records examined<br>Intelehealth / J-PAL South Asia · Research and scientific software</p>
+<a class="cta" href="#methods">Research design ↓</a>
+</div>
+<figure class="plate" aria-labelledby="route-heading">
+<div class="plate-head">
+<span id="route-heading">01 / REFERRAL PATHWAYS</span>
+<span>Illustrative geometry</span>
+</div>
+<svg viewBox="0 0 620 405" role="img" aria-labelledby="map-title map-desc">
+<title id="map-title">Illustrative comparison of an assisted telemedicine visit and a formal referral</title>
+<desc id="map-desc">A fictional settlement, telemedicine spoke, primary health centre and referral facility connected by road routes. No real locations or patient data are shown.</desc>
+<defs>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse">
+<circle cx="3" cy="3" r="1.3" fill="#38515b"/>
+</pattern>
+<linearGradient id="terrain" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#375a5c"/>
+<stop offset="1" stop-color="#27434b"/>
+</linearGradient>
+</defs>
+<rect width="620" height="405" fill="#1c343e"/>
+<rect width="620" height="405" fill="url(#dots)"/>
+<g fill="none" stroke="#648583" stroke-width="1" opacity=".55">
+<path d="M0 300Q70 260 97 284T220 280 335 246 470 300 620 275"/>
+<path d="M0 323Q70 283 97 307T220 303 335 269 470 323 620 298"/>
+<path d="M0 346Q70 306 97 330T220 326 335 292 470 346 620 321"/>
+<path d="M0 367Q70 327 97 351T220 347 335 313 470 367 620 342"/>
+<path d="M0 112Q120 47 212 82T398 71 620 110"/>
+<path d="M0 89Q120 24 212 59T398 48 620 87"/>
+<path d="M0 66Q120 1 212 36T398 25 620 64"/>
+</g>
+<path d="M0 240Q68 197 140 220T267 218 380 165 490 200 620 120" stroke="#567d86" stroke-width="13" fill="none" opacity=".6"/>
+<path d="M93 302L150 248 188 259 230 209 295 213 345 142 421 150 512 82" stroke="#82969a" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<path d="M230 209L253 133 304 93" stroke="#82969a" stroke-width="3" fill="none"/>
+<path id="route-a" d="M93 302L150 248 188 259 230 209" fill="none" stroke="#a9d7ce" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="route-b" d="M93 302L150 248 188 259 230 209 295 213 345 142 421 150 512 82" fill="none" stroke="#f5b29c" stroke-width="4" stroke-dasharray="8 6" stroke-linejoin="round"/>
+<path id="route-c" d="M93 302L150 248 188 259 230 209 253 133 304 93" fill="none" stroke="#c7e5df" stroke-width="4" stroke-dasharray="3 6" opacity=".12"/>
+<g fill="url(#terrain)" stroke="#a9d7ce" stroke-width="1.2">
+<path d="M64 284l29-20 29 20v32H64z"/>
+<path d="M213 194l17-14 17 14v29h-34z"/>
+<rect x="285" y="75" width="38" height="32"/>
+<rect x="488" y="54" width="48" height="39"/>
+</g>
+<g stroke="#dceae7" stroke-width="2">
+<path d="M87 290h12v12H87z"/>
+<path d="M230 194v13m-6-6h12"/>
+<path d="M304 84v13m-6-6h12"/>
+<path d="M512 64v15m-7-7h14"/>
+</g>
+<g font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#f1f6f5">
+<text x="42" y="339">Settlement</text>
+<text x="177" y="237">Telemedicine spoke</text>
+<text x="266" y="62">Primary care</text>
+<text x="445" y="42">Referral facility</text>
+</g>
+<g transform="translate(24 23)" font-family="monospace" font-size="10" fill="#b6c9cd">
+<text>FICTIONAL ROAD NETWORK</text>
+<text y="17">NOT A MAP OF PATIENTS OR FACILITIES</text>
+</g>
+<g transform="translate(24 375)" font-size="10" font-family="system-ui,sans-serif" fill="#d2e1e2">
+<path d="M0 0h22" stroke="#a9d7ce" stroke-width="4"/>
+<text x="28" y="4">Assisted visit</text>
+<path d="M134 0h22" stroke="#f5b29c" stroke-dasharray="5 3" stroke-width="4"/>
+<text x="162" y="4">Formal referral</text>
+</g>
+</svg>
+<div class="route-tabs" role="group" aria-label="Compare conceptual referral pathways">
+<button data-route="compare" aria-pressed="true">Compare both</button>
+<button data-route="assisted" aria-pressed="false">Assisted visit</button>
+<button data-route="primary" aria-pressed="false">PHC alternative</button>
+</div>
+<figcaption class="plate-foot" id="route-caption">Two modelled journeys from a common origin; no real coordinates are displayed.</figcaption>
+</figure>
+</div>
+</section>
+<section class="section paper">
+<div class="wrap">
+<div class="section-head">
+<div>
+<p class="eyebrow">01 / Research programme</p>
+<h2>Two questions of access</h2>
+</div>
+<p>Related but distinct investigations of digital healthcare delivery and the spatial distribution of primary care.</p>
+</div>
+<div class="two">
+<article>
+<p class="label">Telemedicine economics</p>
+<h3>Travel, costs and emissions</h3>
+<p>Statewide modelling of the eSanjeevani programme, comparing assisted teleconsultation journeys with specialty-defined in-person referral pathways. The study considers distance, travel time, transport expenditure, opportunity cost and operational CO₂.</p>
+</article>
+<article>
+<p class="label">Primary-care accessibility</p>
+<h3>Geographic service gaps</h3>
+<p>A separate accessibility assessment linked records for more than 51,000 villages and 8,000 health facilities to identify service gaps. Recommendations on mobile health units and telemedicine targeting were presented to the Ministry of Health and Family Welfare.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section stone" id="methods">
+<div class="wrap">
+<div class="section-head">
+<div>
+<p class="eyebrow">02 / Scientific architecture</p>
+<h2>From routes to economic evidence</h2>
+</div>
+<p>Road-network counterfactuals, population weighting and scenario analysis; estimates depend on the assumed alternative to telemedicine.</p>
+</div>
+<div class="stack">
+<article>
+<span class="index">M1 / Route</span>
+<h3>Distance</h3>
+<p>Road-network routing and eligible referral destinations.</p>
+</article>
+<article>
+<span class="index">M2 / Time</span>
+<h3>Travel mode</h3>
+<p>Conditional mode probabilities and travel-time assumptions.</p>
+</article>
+<article>
+<span class="index">M3 / Cost</span>
+<h3>Expenditure</h3>
+<p>Fare and paratransit scenarios with structural uncertainty.</p>
+</article>
+<article>
+<span class="index">M4 / Carbon</span>
+<h3>Emissions</h3>
+<p>Mode-specific operational transport emissions factors.</p>
+</article>
+<article>
+<span class="index">M5 / Value</span>
+<h3>Time valuation</h3>
+<p>Separate economic perspective on modelled time.</p>
+</article>
+</div>
+<details>
+<summary>Methods, validation and interpretation</summary>
+<p>Python, Docker, OSRM and OpenStreetMap underpin the geospatial pipeline. The analysis considers specialty-defined referral tiers, road-network distances, population weighting, Census transport-mode proxies, sensitivity to alternative referral pathways and district-level ecological associations. The counterfactual is not observed patient behaviour. The separate economic components are not automatically additive, and transport emissions are not a complete lifecycle assessment.</p>
+</details>
+</div>
+</section>
+<section class="section wash" id="explorer">
+<div class="wrap">
+<div class="section-head">
+<div>
+<p class="eyebrow">03 / Research software</p>
+<h2>Explore the assumptions</h2>
+</div>
+<p>A small, executable demonstration of why referral distance and visit substitution matter. It does not reproduce the unpublished Odisha results.</p>
+</div>
+<div class="lab">
+<div>
+<p class="label">Synthetic scenario / 100 consultations</p>
+<h3>Compare modelled round trips</h3>
+<p class="small">Assume a 3 km one-way assisted visit and a variable one-way referral distance. Change the share of consultations assumed to replace the referral journey.</p>
+<div class="field">
+<label for="distance">Referral distance <output id="distance-val">15 km</output>
+</label>
+<input id="distance" type="range" min="3" max="40" step="1" value="15">
+</div>
+<div class="field">
+<label for="substitution">Assumed substitution <output id="sub-val">50%</output>
+</label>
+<input id="substitution" type="range" min="0" max="100" step="5" value="50">
+</div>
+<div class="field">
+<label for="emissions">Illustrative transport emissions <output id="emissions-val">0.08 kg/km</output>
+</label>
+<input id="emissions" type="range" min="0" max="0.25" step="0.01" value="0.08">
+</div>
+<button id="reset" type="button">Reset assumptions</button>
+<details>
+<summary>Equations and limitations</summary>
+<p>Let n = 100, s = assumed substitution fraction, d = one-way referral distance, a = 3 km and e = hypothetical emissions intensity. Avoided travel = 2 × n × s × (d − a); modelled avoided CO₂ = avoided travel × e. Other consultations are assigned zero incremental change for this illustration. These inputs are invented; the full research uses route-specific evidence and mode-dependent factors.</p>
+</details>
+</div>
+<div>
+<svg class="chart" id="chart" viewBox="0 0 460 200" role="img" aria-label="Illustrative travel comparison">
+</svg>
+<div class="metricrow" aria-live="polite">
+<div class="metric">
+<strong id="km">1,200 km</strong>
+<span>Modelled travel avoided</span>
+</div>
+<div class="metric">
+<strong id="co2">96.0 kg</strong>
+<span>Modelled operational CO₂ avoided</span>
+</div>
+</div>
+<p class="status" id="interpretation">The effect depends on both the assumed referral journey and the share of visits replaced.</p>
+<p class="small" id="checks">Synthetic model checks pending.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section paper">
+<div class="wrap">
+<div class="section-head">
+<div>
+<p class="eyebrow">04 / Research outputs</p>
+<h2>Research that can be inspected</h2>
+</div>
+<p>A scientific manuscript, a versioned modelling package and a separate interactive evidence explorer.</p>
+</div>
+<div class="research-note">
+<article>
+<p class="label">First-author manuscript</p>
+<h3>Patient travel, costs and transport emissions</h3>
+<p>A modelling study of Odisha's eSanjeevani programme, developed with Intelehealth colleagues and researchers affiliated with the WHO South-East Asia Regional Office and Johns Hopkins University.</p>
+<details>
+<summary>Publication status and intended journals</summary>
+<p>Under co-author review before journal submission. BMJ Global Health and JMIR Public Health and Surveillance have been considered as potential destinations; no submission or acceptance is claimed. Affiliations describe collaborators, not institutional endorsement.</p>
+</details>
+</article>
+<article>
+<p class="label">Reproducible research software</p>
+<h3>Odisha Evidence Explorer</h3>
+<p>An offline, ten-scene geospatial interface built with Python, JavaScript and MapLibre GL, connecting district comparisons, scenario controls, illustrative routes, methods and documented evidence. The associated scientific package includes modular models, versioned outputs and automated checks.</p>
+<details>
+<summary>Technical status and disclosure</summary>
+<p>The original explorer was prepared and verified for co-author review. The public demonstration above is a separate synthetic example; no original facility locations, patient data, manuscript figures or unpublished estimates are included. Broader release depends on collaborator, data and asset permissions.</p>
+</details>
+</article>
+</div>
+</div>
+</section>
+<div class="wrap">
+<section class="refs">
+<h2>References &amp; source</h2>
+<p>Public documentation of the fellowship and research background.</p>
+<nav aria-label="References">
+<a href="https://www.povertyactionlab.org/sites/default/files/IDCA%202023-24%20Yearbook_2.11.25.pdf#page=10">J-PAL fellowship yearbook ↗</a>
+<a href="https://www.linkedin.com/pulse/dataforimpact-insights-from-utkarshs-fellowship-journey-ifezc">Research interview ↗</a>
+<a href="https://github.com/utkarsh-ag87/energy-research-portfolio">Portfolio source ↗</a>
+</nav>
+</section>
+<footer class="footer">
+<span>© 2026 Utkarsh Agarwal · Research portfolio</span>
+<a href="index.html">← Energy &amp; AI research</a>
+</footer>
+</div>
+</main>
+<script>
+'use strict';const $=id=>document.getElementById(id);try{const t=localStorage.getItem('portfolio-theme');if(t==='dark')document.documentElement.dataset.theme='dark'}catch(e){}function theme(){const d=document.documentElement.dataset.theme==='dark';$('theme').textContent=d?'Light':'Dark';$('theme').setAttribute('aria-pressed',String(d))}theme();$('theme').addEventListener('click',()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('portfolio-theme',document.documentElement.dataset.theme)}catch(e){}theme()});
+const choices={compare:['1','1','.12','Two modelled journeys from a common origin; no real coordinates are displayed.'],assisted:['1','.12','.12','Assisted pathway: the journey ends at the telemedicine spoke.'],primary:['.32','.12','1','Alternative referral destination: eligibility depends on the assumed capability of primary care.']};document.querySelectorAll('[data-route]').forEach(b=>b.addEventListener('click',()=>{const v=choices[b.dataset.route];['route-a','route-b','route-c'].forEach((id,i)=>$(id).setAttribute('opacity',v[i]));$('route-caption').textContent=v[3];document.querySelectorAll('[data-route]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));
+function calc(d,s,e){return {km:200*(s/100)*(d-3),co2:200*(s/100)*(d-3)*e}}const ns='http://www.w3.org/2000/svg';function add(parent,tag,attrs,text){const el=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))el.setAttribute(k,v);if(text!==undefined)el.textContent=text;parent.appendChild(el)}function draw(d){const chart=$('chart');chart.replaceChildren();const max=80;for(const [i,val,label,fill] of [[0,6,'Assisted visit','var(--ok)'],[1,2*d,'Referral journey','var(--rust)']]){const y=50+i*73;add(chart,'text',{x:12,y:y-9,fill:'var(--ink)','font-size':12},label);add(chart,'rect',{x:12,y,width:345*val/max,height:20,fill,rx:1});add(chart,'text',{x:12+345*val/max+8,y:y+15,fill:'var(--ink)','font-size':12,'text-anchor':'start'},val+' km')}add(chart,'text',{x:12,y:185,fill:'var(--muted)','font-size':11},'Illustrative round-trip distance per consultation');chart.setAttribute('aria-label','Assisted round trip 6 kilometres; referral round trip '+2*d+' kilometres')}
+function update(){const d=+$('distance').value,s=+$('substitution').value,e=+$('emissions').value,r=calc(d,s,e);$('distance-val').value=d+' km';$('sub-val').value=s+'%';$('emissions-val').value=e.toFixed(2)+' kg/km';$('km').textContent=r.km.toLocaleString('en-IN',{maximumFractionDigits:0})+' km';$('co2').textContent=r.co2.toFixed(1)+' kg';$('interpretation').textContent=r.km===0?'Under these assumptions no travel is avoided.': 'The model assumes '+s+' of 100 consultations replace a referral journey; it does not estimate that share.';draw(d)}for(const id of ['distance','substitution','emissions'])$(id).addEventListener('input',update);$('reset').addEventListener('click',()=>{$('distance').value=15;$('substitution').value=50;$('emissions').value=.08;update()});let n=0;for(const d of [3,15,40])for(const s of [0,50,100])for(const e of [0,.08,.25]){const r=calc(d,s,e);if(r.km<0||Math.abs(r.co2-r.km*e)>1e-9||(d===3||s===0)&&r.km!==0)throw Error('Model invariant failed');n++}$('checks').textContent='Synthetic model: '+n+' scenarios checked.';update();
+</script>
+</body>
+</html>

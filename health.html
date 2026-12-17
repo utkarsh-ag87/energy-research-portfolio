@@ -11,6 +11,7 @@
 @media(max-width:850px){.wrap{width:calc(100% - 44px)}.hero-grid,.section-head,.lab,.research-note{grid-template-columns:1fr;gap:22px}.lab>div+div{border-left:0;border-top:1px solid var(--rule)}.stack{grid-template-columns:repeat(2,1fr)}.hero{padding:32px 0}.section{padding:35px 0}}@media(max-width:520px){.wrap{width:calc(100% - 30px)}.header{min-height:60px;flex-wrap:wrap;padding:10px 0;gap:8px}.header nav{gap:10px;font-size:11px}.identity{font-size:14px}.header button{padding:6px 9px;font-size:12px}.two,.stack{grid-template-columns:1fr}.lab>div{padding:16px}.plate-head,.plate-foot{font-size:10px;padding:10px;flex-wrap:wrap}.hero-grid{gap:22px}.route-tabs button{font-size:11px}.section-head{gap:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.top{position:static}.route-tabs,.controls,.cta{display:none!important}.section{break-inside:avoid}.plate{box-shadow:none}}
 /* Guided referral journey: the map remains legible without motion. */
 .route-tabs button{display:flex;flex-direction:column;gap:3px;justify-content:center;line-height:1.25}.route-tabs .step-id{font:10px var(--mono);color:#c1d3d7}.route-tabs button[aria-pressed=true] .step-id{color:#ffd0bd}.journey-controls{padding:12px 16px;border-top:1px solid #52717a;display:flex;align-items:center;justify-content:space-between;gap:12px}.journey-controls button{background:transparent;border-color:#688691;color:#eef5f4;font-size:12px;padding:7px 11px;min-height:35px}.journey-controls button:hover{background:#355867}.route-stage{font:11px var(--mono);color:#c1d3d7}.route-progress{height:3px;background:#36525c}.route-progress span{height:100%;display:block;background:#f5b29c;width:100%;transition:width .3s ease}.route-caption{padding:13px 16px 16px;border-top:1px solid #52717a;min-height:90px}.route-caption strong{display:block;color:#f3f6f5;font-size:15px;margin-bottom:3px}.route-caption p{font-size:12px;line-height:1.5;color:#c1d3d7}.route-marker{pointer-events:none;stroke:#1c343e;stroke-width:2}.route-marker[hidden]{display:none}.route-marker-ring{fill:none;stroke-width:1.4;opacity:.85;pointer-events:none}.route-marker-ring[hidden]{display:none}@media(max-width:520px){.journey-controls{padding:10px;gap:8px}.journey-controls button{padding:6px 8px;font-size:11px}.route-caption{padding:11px 10px;min-height:100px}.route-tabs button{padding:10px 6px}.route-tabs .step-id{font-size:9px}}@media(prefers-reduced-motion:reduce){.route-progress span{transition:none}}@media print{.journey-controls,.route-progress{display:none}}
+@media(max-width:520px){.header nav{gap:8px}.header nav a{min-height:28px;display:inline-flex;align-items:center}.header{padding:8px 0}.header nav a[href="#methods"]{display:none}}
 </style>
 </head>
 <body>
@@ -20,7 +21,7 @@
 <a class="identity" href="index.html">
 <span class="mark" aria-hidden="true">UA</span>Utkarsh Agarwal</a>
 <nav aria-label="Page navigation">
-<a href="index.html#work">← Research</a>
+<a href="index.html">← Overview</a><a href="energy.html">Energy</a>
 <a href="#methods">Methods</a>
 <a href="#explorer">Evidence explorer</a>
 <button id="theme" type="button" aria-pressed="false">Dark</button>
@@ -35,7 +36,7 @@
 <h1>Healthcare access.<br>
 <em>The cost of travel.</em>
 </h1>
-<p class="lead">At Intelehealth, as a J-PAL South Asia Data Science Fellow, I examined geographic access to healthcare and the potential travel, economic and environmental consequences of delivering care through telemedicine.</p>
+<p class="lead">As a J-PAL South Asia Data Science Fellow at Intelehealth, I led research on geographic access to care and the economic and environmental implications of assisted telemedicine.</p>
 <p class="meta">Odisha, India · 30 districts · 1.46 million consultation records examined<br>Intelehealth / J-PAL South Asia · Research and scientific software</p>
 <a class="cta" href="#methods">Research design ↓</a>
 </div>
@@ -145,7 +146,7 @@
 <p class="eyebrow">02 / Scientific architecture</p>
 <h2>From routes to economic evidence</h2>
 </div>
-<p>Road-network counterfactuals, population weighting and scenario analysis; estimates depend on the assumed alternative to telemedicine.</p>
+<p>Road-network counterfactuals, population weighting and scenario analysis identify how assumptions about referral pathways affect estimates.</p>
 </div>
 <div class="stack">
 <article>
@@ -176,7 +177,7 @@
 </div>
 <details>
 <summary>Methods, validation and interpretation</summary>
-<p>Python, Docker, OSRM and OpenStreetMap underpin the geospatial pipeline. The analysis considers specialty-defined referral tiers, road-network distances, population weighting, Census transport-mode proxies, sensitivity to alternative referral pathways and district-level ecological associations. The counterfactual is not observed patient behaviour. The separate economic components are not automatically additive, and transport emissions are not a complete lifecycle assessment.</p>
+<p>Python, Docker, OSRM and OpenStreetMap underpin the geospatial pipeline. The analysis considers specialty-defined referral tiers, road-network distances, population weighting, Census transport-mode proxies, sensitivity to alternative referral pathways and district-level ecological associations. Facility selection was cross-validated against Valhalla routing; this does not establish observed travel behaviour. The counterfactual is not observed patient behaviour. The separate economic components are not automatically additive, and transport emissions are not a complete lifecycle assessment.</p>
 </details>
 </div>
 </section>
@@ -187,13 +188,13 @@
 <p class="eyebrow">03 / Research software</p>
 <h2>Explore the assumptions</h2>
 </div>
-<p>A small, executable demonstration of why referral distance and visit substitution matter. It does not reproduce the unpublished Odisha results.</p>
+<p>A mathematical example of how referral distance and substitution affect the estimand. It uses invented inputs, not Odisha findings.</p>
 </div>
 <div class="lab">
 <div>
-<p class="label">Synthetic scenario / 100 consultations</p>
+<p class="label">Synthetic equation demonstration / 100 consultations</p>
 <h3>Compare modelled round trips</h3>
-<p class="small">Assume a 3 km one-way assisted visit and a variable one-way referral distance. Change the share of consultations assumed to replace the referral journey.</p>
+<p class="small">Invented scenario: 3 km one-way assisted visit and a variable referral distance. Change the share of consultations assumed to replace the referral journey.</p>
 <div class="field">
 <label for="distance">Referral distance <output id="distance-val">15 km</output>
 </label>
@@ -241,7 +242,7 @@
 <p class="eyebrow">04 / Research outputs</p>
 <h2>Research that can be inspected</h2>
 </div>
-<p>A scientific manuscript, a versioned modelling package and a separate interactive evidence explorer.</p>
+<p>First-author manuscript, versioned scientific package and interactive evidence explorer.</p>
 </div>
 <div class="research-note">
 <article>
@@ -295,7 +296,7 @@ function markPosition(id,ratio){const path=$('route-'+id),pt=path.getPointAtLeng
 function renderRoute(i,animate=true){hideMarkers();routeIndex=i;const v=routeStages[i];['a','b','c'].forEach((id,j)=>$('route-'+id).setAttribute('opacity',v.opacity[j]));$('route-stage').textContent=String(i+1).padStart(2,'0')+' / 04 · '+v.label;$('route-progress').style.width=((i+1)*25)+'%';$('route-title').textContent=v.title;$('route-caption').textContent=v.text;document.querySelectorAll('[data-route]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.route===v.id)));if(!animate||reduced.matches){v.active.forEach(id=>markPosition(id,1));return}const start=performance.now();function frame(t){const f=Math.min(1,(t-start)/2000);v.active.forEach(id=>markPosition(id,f));if(f<1)routeFrame=requestAnimationFrame(frame)}routeFrame=requestAnimationFrame(frame)}
 function stopJourney(){if(routeTimer!==null)clearInterval(routeTimer);routeTimer=null;routePlaying=false;$('route-play').setAttribute('aria-pressed','false');$('route-play').textContent='Play journey';hideMarkers();routeStages[routeIndex].active.forEach(id=>markPosition(id,1))}
 document.querySelectorAll('[data-route]').forEach(b=>b.addEventListener('click',()=>{stopJourney();renderRoute(routeStages.findIndex(v=>v.id===b.dataset.route))}));$('route-play').addEventListener('click',()=>{if(routePlaying){stopJourney();return}routePlaying=true;$('route-play').setAttribute('aria-pressed','true');$('route-play').textContent='Pause journey';renderRoute(0);routeTimer=setInterval(()=>{if(routeIndex===3){stopJourney();return}renderRoute(routeIndex+1)},3200)});reduced.addEventListener?.('change',()=>{if(reduced.matches){stopJourney();renderRoute(routeIndex,false)}});renderRoute(3,false);
-function calc(d,s,e){return {km:200*(s/100)*(d-3),co2:200*(s/100)*(d-3)*e}}const ns='http://www.w3.org/2000/svg';function add(parent,tag,attrs,text){const el=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))el.setAttribute(k,v);if(text!==undefined)el.textContent=text;parent.appendChild(el)}function draw(d){const chart=$('chart');chart.replaceChildren();const max=80;for(const [i,val,label,fill] of [[0,6,'Assisted visit','var(--ok)'],[1,2*d,'Referral journey','var(--rust)']]){const y=50+i*73;add(chart,'text',{x:12,y:y-9,fill:'var(--ink)','font-size':12},label);add(chart,'rect',{x:12,y,width:345*val/max,height:20,fill,rx:1});add(chart,'text',{x:12+345*val/max+8,y:y+15,fill:'var(--ink)','font-size':12,'text-anchor':'start'},val+' km')}add(chart,'text',{x:12,y:185,fill:'var(--muted)','font-size':11},'Illustrative round-trip distance per consultation');chart.setAttribute('aria-label','Assisted round trip 6 kilometres; referral round trip '+2*d+' kilometres')}
+function calc(d,s,e){return {km:200*(s/100)*(d-3),co2:200*(s/100)*(d-3)*e}}const ns='http://www.w3.org/2000/svg';function add(parent,tag,attrs,text){const el=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))el.setAttribute(k,v);if(text!==undefined)el.textContent=text;parent.appendChild(el)}function draw(d){const chart=$('chart');chart.replaceChildren();const max=80;for(const [i,val,label,fill] of [[0,6,'Assisted visit','var(--ok)'],[1,2*d,'Referral journey','var(--rust)']]){const y=50+i*73;add(chart,'text',{x:12,y:y-9,fill:'var(--ink)','font-size':12},label);add(chart,'rect',{x:12,y,width:315*val/max,height:20,fill,rx:1});add(chart,'text',{x:12+315*val/max+8,y:y+15,fill:'var(--ink)','font-size':12,'text-anchor':'start'},val+' km')}add(chart,'text',{x:12,y:185,fill:'var(--muted)','font-size':11},'Illustrative round-trip distance per consultation');chart.setAttribute('aria-label','Assisted round trip 6 kilometres; referral round trip '+2*d+' kilometres')}
 function update(){const d=+$('distance').value,s=+$('substitution').value,e=+$('emissions').value,r=calc(d,s,e);$('distance-val').value=d+' km';$('sub-val').value=s+'%';$('emissions-val').value=e.toFixed(2)+' kg/km';$('km').textContent=r.km.toLocaleString('en-IN',{maximumFractionDigits:0})+' km';$('co2').textContent=r.co2.toFixed(1)+' kg';$('interpretation').textContent=r.km===0?'Under these assumptions no travel is avoided.': 'The model assumes '+s+' of 100 consultations replace a referral journey; it does not estimate that share.';draw(d)}for(const id of ['distance','substitution','emissions'])$(id).addEventListener('input',update);$('reset').addEventListener('click',()=>{$('distance').value=15;$('substitution').value=50;$('emissions').value=.08;update()});let n=0;for(const d of [3,15,40])for(const s of [0,50,100])for(const e of [0,.08,.25]){const r=calc(d,s,e);if(r.km<0||Math.abs(r.co2-r.km*e)>1e-9||(d===3||s===0)&&r.km!==0)throw Error('Model invariant failed');n++}$('checks').textContent='Synthetic model: '+n+' scenarios checked.';update();
 </script>
 </body>

@@ -1,21 +1,35 @@
-# Utkarsh Agarwal | Energy systems & applied AI
+# Utkarsh Agarwal | Energy, economics and applied AI
 
-A research-led portfolio about electricity markets, distributed flexibility, grid decarbonisation and the engineering needed to make these systems inspectable.
+[Visit the portfolio](https://utkarsh-energy-research-portfolio.vercel.app) · [Source](index.html)
 
-**Explore the portfolio:** [interactive source](index.html). The demonstration uses invented inputs and an explicit two-period energy-shifting model. It is new portfolio software, not an existing field deployment or a calibrated digital twin.
+A personal research portfolio, not a product deployment. It connects electricity-market research, demand flexibility, applied AI, economic evaluation, and scientific computing with an independent energy-technology venture.
 
-## Selected work
-- Electricity-market research and demand-flexibility engineering (POW-DR): chronological forecasting evaluation, utility programme design, scheduling and evidence-linked regulatory research. Historical code and data remain private.
-- Independent energy venture: three tested, simulated product experiences for households, buildings and industry, and utilities. Hardware integration, calibrated digital twins, live dispatch, carbon accounting and VPP coordination remain research and development directions.
-- AI research and evaluation: statistical and neural model comparison, GPU experiments, open-weight inference, data provenance, independent verification and human-directed AI-assisted software engineering.
-- Health and climate: geospatial modelling of telemedicine access and scientific communication; collaborative research, with private data and unpublished outputs excluded.
+## What to explore
+- **System atlas:** four perspectives on a conceptual 3D-projected electricity network, with user-controlled camera motion and playback.
+- **Research record:** six filterable research and engineering cases, with technical notes and evidence boundaries.
+- **Engineering artifact:** the supplied original DevX Mission Control synthetic-fixture capture, re-encoded without embedded source metadata.
+- **Counterfactual experiment:** a deterministic 24-hour energy-shifting model, controllable emissions and procurement-price assumptions, hourly inspection and synthetic CSV export.
+- **Research direction:** hardware/software interoperability, physics-informed digital twins, demand response, VPPs, grid decarbonisation, measurement and verification, and evaluation infrastructure.
+- **Professional journey:** selected career and academic milestones and public institutional references.
+
+## Run and inspect
+Open `index.html` in a modern browser. No framework, external libraries, accounts, keys, or private datasets are needed. The screenshot is embedded; this is a portable single-file release.
+
+The synthetic model starts from a daily aggregate of 2,473 kWh. A fraction of load is shifted from four evening hours to four receiving hours. The default reference produces a 27 kW reduction in maximum demand, approximately 45 kg modelled avoided CO₂ and ₹450 illustrative procurement expenditure avoided. These are **invented-input accounting results**, not empirical outcomes. A more carbon-intensive or expensive receiving window can worsen the result. The model excludes physical and network constraints, rebound, losses, additionality and uncertainty. It is not a carbon-credit methodology or calibrated digital twin.
+
+## Design system
+Provisional **Earth and Lake** interpretation, informed by the founder's supplied Spiti, Chinar and Dal, and Deccan Laterite design research. Warm mineral ground, blue-black ink, lake action and rust signal; serif editorial hierarchy, restrained technical labels, light/dark role tokens. The exact original token file and Anek font assets were not available. Fonts use system fallbacks; this is not an adoption decision for either venture.
+
+Animation is user-initiated, can be paused, and respects reduced-motion preferences. Chart series are distinguished by line pattern and point shape rather than colour alone. The technical record uses progressive disclosure rather than decorative dashboard metrics.
+
+References for design reasoning: [Apple motion](https://developer.apple.com/design/human-interface-guidelines/motion), [Microsoft Fluent motion](https://learn.microsoft.com/en-us/windows/apps/design/motion/), [Google PAIR](https://pair.withgoogle.com/guidebook-v2/), [Google Design: meaningful motion](https://design.google/library/making-motion-meaningful), [NVIDIA design and simulation](https://developer.nvidia.com/topics/design-and-simulation), [Anthropic effective agents](https://www.anthropic.com/research/building-effective-agents), [OpenAI research visualisation example](https://academy.openai.com/en/public/blogs/from-hypothesis-to-dashboard-in-an-hour), [Notion design and language](https://www.notion.com/blog/meet-randy). These are design and engineering references, not affiliations or copied visual identities.
+
+## Verification
+The exact source was checked locally in headless Chromium: 28 browser/interaction checks, including all four atlas perspectives, rotation and playback controls, filter controls, the original screenshot viewer, adverse and zero-shift scenarios, reset, hour selection, CSV export and independent energy-balance arithmetic, dark mode, reduced-motion settings, and no horizontal overflow at 320, 390, 768, 1024 and desktop widths. The page runs 162 deterministic model assertions across 27 scenarios. Minimum calculated text-role contrast against the four principal surfaces: 4.99:1 in light and 5.25:1 in dark. These scoped checks do not establish cross-browser, assistive-technology, colour-vision simulation or full WCAG conformance.
 
 ## Public corroboration
-- [data.org fellow profile](https://data.org/people/utkarsh-agarwal/)
-- [Data and climate fellowship journey](https://data.org/playbooks/lessons-from-indias-data-capacity-accelerator-for-climate-and-health/c/fellow-and-learner-journeys/utkarsh-agarwal-2/)
-- [J-PAL fellowship yearbook, page 10](https://www.povertyactionlab.org/sites/default/files/IDCA%202023-24%20Yearbook_2.11.25.pdf#page=10)
+- [J-PAL IDCA fellowship yearbook, p. 10](https://www.povertyactionlab.org/sites/default/files/IDCA%202023-24%20Yearbook_2.11.25.pdf#page=10)
+- [J-PAL research interview](https://www.linkedin.com/pulse/dataforimpact-insights-from-utkarshs-fellowship-journey-ifezc)
+- [data.org fellow cohort](https://data.org/our-work/fellows/)
 
-## Run
-Open `index.html` locally in a modern browser. No dependencies, keys, data downloads or server required. All numerical examples are illustrative; the model conserves daily shifted energy and explicitly exposes assumptions. It does not establish customer savings, field performance, avoided emissions or eligibility for carbon credits.
-
-This portfolio's website and illustrative model were prepared with AI assistance. Previous research and prototypes reflect human-directed work with collaborators and AI tools where applicable. No private repositories, restricted research outputs, former-employer code, or venture source code are included. The underlying research artefacts remain subject to their respective rights. No broader licence is granted by publishing this portfolio.
+The new portfolio software was prepared with AI assistance. Earlier research and prototypes involved human-directed work, collaborators and AI-assisted development where applicable. No former-employer code, private venture source, restricted datasets or unpublished research outputs are included. Publication of this portfolio does not grant rights to the underlying private projects.

@@ -2,7 +2,7 @@
 
 [Portfolio overview](https://utkarsh-energy-research-portfolio.vercel.app/) · [Energy research](https://utkarsh-energy-research-portfolio.vercel.app/energy.html) · [Health and climate](https://utkarsh-energy-research-portfolio.vercel.app/health.html) · [Products and AI systems](https://utkarsh-energy-research-portfolio.vercel.app/systems.html)
 
-Research and engineering portfolio for the December 2026 application edition. The four routes separate a concise professional overview, electricity-market and flexibility research, collaborative Odisha health research, and product and AI engineering.
+Research and engineering portfolio for the December 2026 application edition. The four routes separate a concise professional overview, electricity-market and flexibility research, collaborative Odisha health research, and product and AI engineering, with an interactive agent/knowledge architecture and a fixed public regulatory evidence navigator.
 
 - Overview: conceptual energy-system atlas, research cases, Mission Control synthetic fixture and professional journey.
 - Energy: data infrastructure, CERC deviation settlement, two-stage grid-stress models, IEX model selection, demand-response RCT design, VPP architecture and optimisation.
@@ -18,7 +18,7 @@ The [2024 CERC Gazette](https://cercind.gov.in/regulations/192-GAZ.pdf#page=13),
 
 ## Release verification
 
-The products expansion passed 69 internal link/fragment checks and 23 JavaScript assertions for the seven-stage architecture selector and theme toggles using a simulated DOM. A fresh real-browser regression of this expansion has not been performed.
+Final polish: 261/261 local Chromium checks across all four routes, including 20 page/viewport combinations, visible navigation at each width, keyboard activation of the architecture and evidence controls, both themes and fail-closed handling of an unsupported regulatory question. Seven additional motion/navigation/focus probes and 71 internal anchor checks passed. The unchanged DSM calculation passed 137 standalone assertions and 2,814 independent Decimal-reference cases. Testing used local page content; external script loading and anonymous production access are not established by those checks.
 
 Previous three-page release verification:
 
